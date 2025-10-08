@@ -1,0 +1,8 @@
+:root { font-family: system-ui, Arial, sans-serif; color-scheme: light dark; }
+body { margin: 0; background: #0b0b0b; color: #f5f5f5; }
+.container { max-width: 860px; margin: 2rem auto; padding: 0 1rem; }
+.btn { padding: .6rem 1rem; border: 0; border-radius: .5rem; cursor: pointer; }
+.btn-primary { background: #5964ff; color: white; }
+.btn-secondary { background: #2b2b2b; color: #eaeaea; }
+.card { background: #141414; border: 1px solid #222; border-radius: 1rem; padding: 1.25rem; }
+.stack { display: flex; gap: .75rem; align-items: center; flex-wrap: wrap; }
